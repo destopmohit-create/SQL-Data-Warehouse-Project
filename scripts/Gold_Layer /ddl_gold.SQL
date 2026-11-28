@@ -1,3 +1,23 @@
+/*
+================================================================================
+DDL Script: Build Gold Layer Views
+================================================================================
+
+Script Purpose:
+    This script creates the Gold Layer views in the Data Warehouse.
+    The Gold Layer contains the final Fact and Dimension views organized
+    using a Star Schema model.
+
+    These views combine and transform data from the Silver Layer to provide
+    structured, enriched, and business-ready information for analysis.
+
+Usage:
+    - Provides Fact and Dimension views for analytical queries.
+    - Supports business reporting and data analysis.
+    - Allows users to access consolidated data from the Silver Layer.
+
+================================================================================
+*/
 USE DataWarehouse;
 GO
 
